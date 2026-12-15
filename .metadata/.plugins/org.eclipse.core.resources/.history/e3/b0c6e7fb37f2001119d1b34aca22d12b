@@ -1,0 +1,21 @@
+package com.excelr.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import entity.java.com.excelr.Employee;
+import repo.java.com.excelr.EmployeeRepo;
+
+@Service
+public class EmployeeService {
+
+	@Autowired
+	private EmployeeRepo employeeRepo;
+	
+	// for creating employee details
+	
+	public Employee addEmployee(Employee employee)
+	{
+		return employeeRepo.save(employee);
+	}
+}

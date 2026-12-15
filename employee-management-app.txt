@@ -1,0 +1,12 @@
+Backend codes
+-------------
+required files
+--------------
+1.pom.xml(spring data jpa , spring web , MySQL Driver , spring security)
+2.Main.java
+3.configure Database related details in application.properties
+4.create Entity class(Employee.java , User.java , LoginRequest.java)
+5.create a repository interface(EmployeeRepo.java , UserRepository.java)
+6.create service class (EmployeeService.java , UserService.java)
+7.create controller class(EmployeeController.java , UserController.java)
+8.create a security configurations(SecurityConfig.java , MyUserDetailsService.java , UserPrinciple.java)
